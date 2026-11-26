@@ -1,0 +1,144 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+<title>城市诗歌朗诵夜 · Poetry Reading Night</title>
+<style>
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: clamp(12px, 4vw, 36px);
+    background: #FFF6D9;
+    color: #302b25;
+    font: 16px/1.75 "Microsoft YaHei", sans-serif;
+    text-align: center;
+  }
+
+  .page {
+    display: inline-block;
+    background-color: #FFFBF0;
+    box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+    text-align: left;
+    max-width: 720px;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+    font-family: Georgia, "Songti SC", SimSun, serif;
+    line-height: 1.25;
+  }
+
+  h1 { font-size: clamp(30px, 7vw, 50px); }
+  h2, h3 { font-size: 24px; }
+  p { margin: 0.65em 0; }
+
+  .hero {
+    padding: clamp(24px, 7vw, 52px);
+    color: #fff6d9;
+    background: #30231d;
+    border-bottom: 5px solid #b56c46;
+  }
+
+  div::first-line { font-weight: 700; }
+  .hero::first-line { color: #f4c692; font-size: 1.3em; }
+  .hero h1 { margin: 12px 0 6px; }
+  .subtitle { color: #f4c692; font: italic 20px Georgia, serif; }
+
+  .section { padding: 24px clamp(16px, 6vw, 40px) 0; }
+  .section h2, .section h3 { color: #663624; }
+  p::first-letter { color: #8e312a; font-size: 1.5em; font-weight: 700; line-height: 1; }
+  .poem { padding-left: 14px; border-left: 2px solid #b56c46; }
+
+  p#intro {
+    padding: 10px 14px;
+    background: #f5e7bf;
+    color: #653122;
+    font-size: 1.05em;
+    font-weight: 700;
+  }
+
+  table {
+    width: 100%;
+    margin-top: 12px;
+    border-collapse: collapse;
+    font-size: 0.92em;
+  }
+
+  th, td {
+    padding: 8px;
+    border: 1px solid #d9c6a1;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th { background: #eddbb1; }
+  th:first-child { width: 24%; }
+  div table a { font-weight: 700; text-underline-offset: 3px; }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    padding: 8px 0;
+  }
+
+  a:link { color: #204d77; }
+  a:visited { color: #634076; }
+  a.red { --link-color: #8e312a; }
+  a.blue { --link-color: #204d77; }
+  .links a:link, .links a:visited { color: var(--link-color); }
+  a:hover { text-decoration-thickness: 2px; }
+  a:active, .links a:active { color: #522b1b; }
+
+  .notice {
+    margin-top: 24px;
+    padding: 20px clamp(16px, 6vw, 40px);
+    background: #f5e7bf;
+    border-top: 1px solid #d9c6a1;
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <div class="hero">
+      弦遇小提琴社 · 招新活动
+      <h1>城市诗歌朗诵夜</h1>
+      <div class="subtitle" lang="en">Poetry Reading Night</div>
+    </div>
+
+    <div class="section">
+      <h2 id="intro">活动介绍</h2>
+      <p>带一首你喜欢的诗来，读给大家听。弦遇小提琴社将在朗诵间隙演奏短曲，报名时可以选择朗诵、伴奏或现场旁听。</p>
+      <p class="poem">“海上生明月，天涯共此时。”你可以选一首熟悉的古诗，也可以读一段自己写的诗。</p>
+      <p>夜色降临后，街灯、晚风和归途上的脚步声都可以写进诗里。开场会安排一次共读，欢迎带来一首与你生活的城市有关的诗。</p>
+      <p id="intro">重要提示：朗诵和伴奏每人限时三分钟，请提前准备好诗稿或曲谱。</p>
+    </div>
+
+    <div class="section">
+      <h3>活动报名信息</h3>
+      <table aria-label="活动报名信息">
+        <tr><th scope="col">项目</th><th scope="col">具体安排</th></tr>
+        <tr><td>活动时间</td><td>周六 19:00–20:30（演示安排）</td></tr>
+        <tr><td>活动地点</td><td>校内学生活动中心排练室（演示场地）</td></tr>
+        <tr><td>参与方式</td><td>朗诵、伴奏或旁听。</td></tr>
+        <tr><td>携带材料</td><td>朗诵者带诗稿，伴奏者带曲谱，旁听者可直接到场。</td></tr>
+        <tr><td>现场签到</td><td>活动开始前 15 分钟开放。<a href="#notice">查看签到公告</a></td></tr>
+      </table>
+    </div>
+
+    <div class="section">
+      <div class="links">
+        <a class="red" href="https://hongchenwusdnu.github.io/bookstore/job4.html">查看往期活动照片</a>
+        <a class="blue" href="https://kardsa.github.io/zhao-0122-work2/work2.html">在线咨询活动详情</a>
+      </div>
+    </div>
+
+    <div class="notice" id="notice">
+      <h3>活动公告</h3>
+      <p>签到时间<br>活动开始前 15 分钟开放签到。</p>
+      <p>朗诵与伴奏<br>请自备诗稿或曲谱，按签到时确认的顺序上台。</p>
+      <p>招新交流<br>活动结束后可以留下来了解社团排练和入社安排。</p>
+    </div>
+  </div>
+</body>
+</html>
